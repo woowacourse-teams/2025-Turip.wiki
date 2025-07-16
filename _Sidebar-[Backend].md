@@ -11,4 +11,6 @@
 
 - [안드로이드 sdk 버전 선정 이유](https://github.com/woowacourse-teams/2025-Turip/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-sdk-%EB%B2%84%EC%A0%84-%EC%84%A0%EC%A0%95-%EC%9D%B4%EC%9C%A0)
 
+- [안드로이드 코드 컨벤션](https://github.com/woowacourse-teams/2025-Turip/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
+
 ## [Backend]
