@@ -5,6 +5,9 @@
 
 - [기획정의서](https://github.com/woowacourse-teams/2025-Turip/wiki/%EA%B8%B0%ED%9A%8D%EC%A0%95%EC%9D%98%EC%84%9C)
 
+## [공통]
+- [팀 그라운드 룰](https://github.com/woowacourse-teams/2025-Turip/wiki/%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+
 ## [Android]
 
 - [안드로이드 기술 스택 선정 이유](https://github.com/woowacourse-teams/2025-Turip/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EC%84%A0%EC%A0%95-%EC%9D%B4%EC%9C%A0)
