@@ -17,3 +17,5 @@
 - [안드로이드 코드 컨벤션](https://github.com/woowacourse-teams/2025-Turip/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## [Backend]
+
+- [백엔드 기술 스택 선택 이유](https://github.com/woowacourse-teams/2025-Turip/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EC%84%A0%ED%83%9D-%EC%9D%B4%EC%9C%A0)
