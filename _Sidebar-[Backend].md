@@ -1,4 +1,5 @@
 # Turip wiki
+- [[Home]]
 
 ## 기획
 
