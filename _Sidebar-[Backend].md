@@ -1,11 +1,11 @@
 # Turip wiki
 - [[Home]]
 
-## [기획]
+## [📄 기획]
 
 - [기획정의서](https://github.com/woowacourse-teams/2025-Turip/wiki/%EA%B8%B0%ED%9A%8D%EC%A0%95%EC%9D%98%EC%84%9C)
 
-## [공통]
+## [🎈 팀문화]
 - [팀 그라운드 룰](https://github.com/woowacourse-teams/2025-Turip/wiki/%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 
 ## [Android]
