@@ -24,3 +24,5 @@
 - [백엔드 기술 스택 선택 이유](https://github.com/woowacourse-teams/2025-Turip/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EC%84%A0%ED%83%9D-%EC%9D%B4%EC%9C%A0)
 
 - [백엔드 코드 컨벤션](https://github.com/woowacourse-teams/2025-Turip/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
+
+- [백엔드 코드 리뷰 문화](https://github.com/woowacourse-teams/2025-Turip/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EC%BD%94%EB%93%9C-%EB%A6%AC%EB%B7%B0-%EB%AC%B8%ED%99%94)
