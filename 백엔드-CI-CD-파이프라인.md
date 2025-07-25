@@ -21,7 +21,7 @@
 ### CI / CD 파이프라인 구축 방법 - Github Actions
 
 - Github에서 자체적으로 제공하는 **Github Actions**를 통해 CI/CD 파이프라인을 구축한다. Github Actions를 선택한 이유는 아래와 같다.
-    - 코드 저장소를 github으로 선택했는데, github actions를 통해 워크플로우를 쉽게 설정할 수 있다.
+    - 코드 저장소를 github으로 선택했기에, github actions를 통해 워크플로우를 쉽게 설정할 수 있다.
     - .github 디렉터리에 워크플로우를 작성해서 넣어주면, Github에서 클라우드 서버 등 제공해주기 때문에, 간편하게 이용할 수 있다.
 
 ---
