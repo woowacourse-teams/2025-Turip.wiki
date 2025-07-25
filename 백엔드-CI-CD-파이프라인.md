@@ -21,8 +21,8 @@
 ### CI / CD 파이프라인 구축 방법 - Github Actions
 
 - Github에서 자체적으로 제공하는 **Github Actions**를 통해 CI/CD 파이프라인을 구축한다. Github Actions를 선택한 이유는 아래와 같다.
-    - 코드 저장소를 github으로 선택했기에, github actions를 통해 워크플로우를 쉽게 설정할 수 있다.
-    - .github 디렉터리에 워크플로우를 작성해서 넣어주면, Github에서 클라우드 서버 등 제공해주기 때문에, 간편하게 이용할 수 있다.
+    - 코드 저장소를 github으로 선택했기에, github actions를 통해 워크플로우를 쉽게 설정할 수 있다. 또한 github repository에서 push, merge 등 다양한 상황을 트리거로 삼아 워크플로우를 수행할 수 있다.
+    - .github 디렉터리에 워크플로우를 작성해서 넣어주면, Github에서 가상 머신 등을 제공해주기 때문에, 간편하게 이용할 수 있다.
 
 ---
 
@@ -48,7 +48,7 @@ on:
 ```yaml
 jobs:
   build_and_test: # CI 과정
-     runs-on: ubuntu-latest # github가 관리하는 server에서 CI 실행
+     runs-on: ubuntu-latest # github가 관리하는 가상 머신에서 CI 실행
 ```
 
 - CI 과정은 github가 제공해주는 가상 머신에서 수행한다.
@@ -57,7 +57,7 @@ jobs:
        
      steps: 
      - name: Checkout code
-       uses: actions/checkout@v4 # 현재 이 워크플로우가 실행되는 가상 머신이, 내 코드를 clone 받도록 함
+       uses: actions/checkout@v4 # 현재 이 워크플로우가 실행되는 가상 머신에 repository 코드를 clone 받도록 함
 
      - name: Set up Gradle
        uses: gradle/actions/setup-gradle@v3
@@ -85,19 +85,19 @@ jobs:
          path: backend/build/libs/*SNAPSHOT.jar
 ```
 
-- 가상 머신에서 레포지토리 코드를 clone받고, 빌드와 테스트를 위한 세팅을 한 후, 빌드와 테스트를 한다.
+- 가상 머신에서 레포지토리 코드를 clone받고, 빌드와 테스트를 위한 gradle, jdk 세팅을 한 후, 빌드와 테스트를 한다.
 - 빌드 결과로 얻은 실행 가능한 jar파일을 GitHub Actions 아티팩트 저장소에 업로드한다.
 
 ```yaml
   deploy: # CD 과정
     needs: build_and_test # build_and_test(CI) 과정이 끝난 이후 실행
-    runs-on: self-hosted # EC2에 띄워진 github runners가 실행
+    runs-on: self-hosted # EC2에 설치된 github runners가 실행
     if: github.event_name == 'push' # PR 날릴 때 말고, merge 될 때만 실행
 ```
 
 - CD 과정은 PR이 merge되는 경우에만 수행된다.
 - 빌드 과정과 달리, Github가 띄워주는 가상 머신을 이용하지 않고, 우리 서버에서 직접 실행한다. 이를 위해 서버에 github runners 환경을 설정해줘야 한다.
-    - 이유는, 우리는 서버를 ec2에 띄우려 하는데 ec2의 네트워크 보안 설정 상 github 가상 머신에서 ec2에 접근할 수 없었다.(ec2에서 서버를 실행하는 명령어를 수행할 수 없었다.) 따라서 애초부터 ec2에서 CD과정을 수행하도록 한다.
+    - 이유는, 우리는 서버를 ec2에 띄우려 하는데, 생성한 ec2의 네트워크 보안 설정 상 github 가상 머신에서 ec2 서버에 접속할 수 없었다.(ec2에서 서버를 실행하는 명령어를 수행할 수 없었다.) 따라서 애초부터 ec2에서 CD과정을 수행하도록 한다.
 
 ```yaml
     steps:
@@ -118,7 +118,7 @@ jobs:
           echo "JAR_NAME=$(basename $JAR_FILE)" >> $GITHUB_OUTPUT
           echo "JAR file located at: $JAR_FILE"
 
-      - name: Kill Existing Server On Port 80 # 기존 80포트에 돌아가던 서버 죽이기
+      - name: Kill Existing Server On Port 80 # 기존 80포트에 돌아가던 서버 내리기
         run: |
           PID=$(sudo lsof -t -i :80 || true)
           if [ -n "$PID" ]; then
@@ -140,4 +140,4 @@ jobs:
           sudo nohup java -jar "$TARGET_JAR" --server.port=80 > /dev/null 2>&1 &
 ```
 
-- CI 과정에서 올렸던 jar 파일을 다운로드하고, 기존 80포트에서 돌고 있던 서버를 내리고, jar파일을 실행시켜 서버를 다시 80포트에 띄운다.
+- CI 과정에서 올렸던 jar 파일을 다운로드하고, 기존 80포트에서 돌고 있던 서버를 내리고, jar 파일을 실행시켜 서버를 다시 80포트에 띄운다.
