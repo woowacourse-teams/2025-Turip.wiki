@@ -36,3 +36,5 @@
 - [백엔드 로깅 전략](https://github.com/woowacourse-teams/2025-Turip/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EB%A1%9C%EA%B9%85-%EC%A0%84%EB%9E%B5)
 
 - [백엔드 모니터링 구성 및 선택 이유](https://github.com/woowacourse-teams/2025-Turip/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EA%B5%AC%EC%84%B1-%EB%B0%8F-%EC%84%A0%ED%83%9D-%EC%9D%B4%EC%9C%A0)
+
+- [백엔드 TLS 인증서 발급 도구 선택 이유](https://github.com/woowacourse-teams/2025-Turip/wiki/TLS-%EC%9D%B8%EC%A6%9D%EC%84%9C-%EB%B0%9C%EA%B8%89-%EB%8F%84%EA%B5%AC-%EC%84%A0%ED%83%9D-%EC%9D%B4%EC%9C%A0)
