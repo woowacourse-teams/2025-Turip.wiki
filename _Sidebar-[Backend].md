@@ -21,6 +21,8 @@
 
 - [안드로이드 로깅 전략](https://github.com/woowacourse-teams/2025-Turip/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EB%A1%9C%EA%B9%85-%EC%A0%84%EB%9E%B5)
 
+- [시맨틱 버저닝](https://github.com/woowacourse-teams/2025-Turip/wiki/%EC%8B%9C%EB%A7%A8%ED%8B%B1-%EB%B2%84%EC%A0%80%EB%8B%9D)
+
 ## 🖥️ Backend
 
 - [백엔드 기술 스택 선택 이유](https://github.com/woowacourse-teams/2025-Turip/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EC%84%A0%ED%83%9D-%EC%9D%B4%EC%9C%A0)
