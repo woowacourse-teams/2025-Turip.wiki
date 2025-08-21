@@ -39,4 +39,4 @@
 
 - [백엔드 TLS 인증서 발급 도구 선택 이유](https://github.com/woowacourse-teams/2025-Turip/wiki/TLS-%EC%9D%B8%EC%A6%9D%EC%84%9C-%EB%B0%9C%EA%B8%89-%EB%8F%84%EA%B5%AC-%EC%84%A0%ED%83%9D-%EC%9D%B4%EC%9C%A0)
 
--[백엔드 DB 선정 이유 및 설정 이유](https://github.com/woowacourse-teams/2025-Turip/wiki/DB-%EC%84%A4%EC%A0%95-%EB%B0%8F-%EC%84%A0%EC%A0%95-%EC%9D%B4%EC%9C%A0)
+- [백엔드 DB 선정 이유 및 설정 이유](https://github.com/woowacourse-teams/2025-Turip/wiki/DB-%EC%84%A4%EC%A0%95-%EB%B0%8F-%EC%84%A0%EC%A0%95-%EC%9D%B4%EC%9C%A0)
