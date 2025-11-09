@@ -41,4 +41,4 @@
 
 - [백엔드 DB 선정 이유 및 설정 이유](https://github.com/woowacourse-teams/2025-Turip/wiki/DB-%EC%84%A4%EC%A0%95-%EB%B0%8F-%EC%84%A0%EC%A0%95-%EC%9D%B4%EC%9C%A0)
 
-- [백엔드 무중단 배포] (https://github.com/woowacourse-teams/2025-Turip/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EB%AC%B4%EC%A4%91%EB%8B%A8-%EB%B0%B0%ED%8F%AC)
+- [백엔드 무중단 배포](https://github.com/woowacourse-teams/2025-Turip/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EB%AC%B4%EC%A4%91%EB%8B%A8-%EB%B0%B0%ED%8F%AC)
